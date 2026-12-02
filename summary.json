@@ -1,0 +1,192 @@
+{
+ "cohort_cases": 195,
+ "tumor_samples": 195,
+ "normal_samples": 50,
+ "genes_in_matrix": 59427,
+ "subtype_counts": {
+  "Basal": 40,
+  "LumB": 40,
+  "Her2": 40,
+  "LumA": 40,
+  "Normal": 35
+ },
+ "de_significant": 6848,
+ "de_up": 4218,
+ "de_down": 2630,
+ "de_top_up": [
+  {
+   "gene": "CST1",
+   "log2FoldChange": 7.87
+  },
+  {
+   "gene": "CASP14",
+   "log2FoldChange": 7.68
+  },
+  {
+   "gene": "DSCAM-AS1",
+   "log2FoldChange": 7.64
+  },
+  {
+   "gene": "S100A7A",
+   "log2FoldChange": 7.52
+  },
+  {
+   "gene": "ACTL8",
+   "log2FoldChange": 7.47
+  }
+ ],
+ "de_top_down": [
+  {
+   "gene": "LEP",
+   "log2FoldChange": -6.42
+  },
+  {
+   "gene": "FP325317.1",
+   "log2FoldChange": -6.33
+  },
+  {
+   "gene": "LINCADL",
+   "log2FoldChange": -6.02
+  },
+  {
+   "gene": "GLYAT",
+   "log2FoldChange": -5.97
+  },
+  {
+   "gene": "AQP7P2",
+   "log2FoldChange": -5.79
+  }
+ ],
+ "mutation_cases": 183,
+ "mutation_pct": {
+  "TP53": 53.0,
+  "PIK3CA": 28.4,
+  "GATA3": 6.6,
+  "CDH1": 8.7,
+  "MAP3K1": 6.6,
+  "KMT2C": 7.1
+ },
+ "median_mutations_per_tumor": 39.0,
+ "survival": {
+  "n_survival": 195,
+  "deaths": 26,
+  "logrank_pam50_p": 0.4130962333778918,
+  "logrank_er_p": 0.4842193206026857,
+  "median_os_years": {
+   "LumA": 8.93,
+   "LumB": null,
+   "Basal": null,
+   "Her2": 17.68,
+   "Normal": 11.68
+  },
+  "cox_n": 175,
+  "cox_hr": [
+   {
+    "term": "age_years",
+    "hr": 1.018,
+    "ci_low": 0.988,
+    "ci_high": 1.048,
+    "p_value": 0.235
+   },
+   {
+    "term": "stage_num",
+    "hr": 1.481,
+    "ci_low": 0.874,
+    "ci_high": 2.508,
+    "p_value": 0.144
+   },
+   {
+    "term": "pam50_Basal",
+    "hr": 1.043,
+    "ci_low": 0.429,
+    "ci_high": 2.537,
+    "p_value": 0.927
+   },
+   {
+    "term": "pam50_Her2",
+    "hr": 1.095,
+    "ci_low": 0.448,
+    "ci_high": 2.676,
+    "p_value": 0.841
+   },
+   {
+    "term": "pam50_LumB",
+    "hr": 1.526,
+    "ci_low": 0.652,
+    "ci_high": 3.569,
+    "p_value": 0.33
+   },
+   {
+    "term": "pam50_Normal",
+    "hr": 1.37,
+    "ci_low": 0.571,
+    "ci_high": 3.286,
+    "p_value": 0.481
+   }
+  ]
+ },
+ "expression_medians": {
+  "ESR1_LumA_median_log2tpm": 7.12,
+  "ESR1_LumB_median_log2tpm": 7.45,
+  "ESR1_Basal_median_log2tpm": 0.98,
+  "ESR1_Her2_median_log2tpm": 1.52,
+  "ESR1_Normal_median_log2tpm": 4.22,
+  "ERBB2_LumA_median_log2tpm": 6.88,
+  "ERBB2_LumB_median_log2tpm": 6.81,
+  "ERBB2_Basal_median_log2tpm": 5.74,
+  "ERBB2_Her2_median_log2tpm": 10.25,
+  "ERBB2_Normal_median_log2tpm": 6.66,
+  "PGR_LumA_median_log2tpm": 5.79,
+  "PGR_LumB_median_log2tpm": 3.79,
+  "PGR_Basal_median_log2tpm": 0.33,
+  "PGR_Her2_median_log2tpm": 0.48,
+  "PGR_Normal_median_log2tpm": 2.24
+ },
+ "cohort_table": [
+  {
+   "subtype": "LumA",
+   "cases": 40,
+   "median_age": 53.5,
+   "deaths": 3,
+   "er_positive_pct": 92.5,
+   "pr_positive_pct": 90.0,
+   "her2_positive_pct": 12.5
+  },
+  {
+   "subtype": "LumB",
+   "cases": 40,
+   "median_age": 60.0,
+   "deaths": 6,
+   "er_positive_pct": 97.5,
+   "pr_positive_pct": 85.0,
+   "her2_positive_pct": 20.0
+  },
+  {
+   "subtype": "Basal",
+   "cases": 40,
+   "median_age": 52.0,
+   "deaths": 4,
+   "er_positive_pct": 7.5,
+   "pr_positive_pct": 5.0,
+   "her2_positive_pct": 10.0
+  },
+  {
+   "subtype": "Her2",
+   "cases": 40,
+   "median_age": 56.0,
+   "deaths": 6,
+   "er_positive_pct": 22.5,
+   "pr_positive_pct": 7.5,
+   "her2_positive_pct": 65.0
+  },
+  {
+   "subtype": "Normal",
+   "cases": 35,
+   "median_age": 53.0,
+   "deaths": 7,
+   "er_positive_pct": 54.3,
+   "pr_positive_pct": 45.7,
+   "her2_positive_pct": 5.7
+  }
+ ]
+}

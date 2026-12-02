@@ -1,0 +1,6 @@
+subtype,cases,median_age,deaths,er_positive_pct,pr_positive_pct,her2_positive_pct
+LumA,40,53.5,3,92.5,90.0,12.5
+LumB,40,60.0,6,97.5,85.0,20.0
+Basal,40,52.0,4,7.5,5.0,10.0
+Her2,40,56.0,6,22.5,7.5,65.0
+Normal,35,53.0,7,54.3,45.7,5.7

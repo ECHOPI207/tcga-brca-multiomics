@@ -1,0 +1,9 @@
+pandas
+numpy
+scipy
+matplotlib
+pydeseq2
+lifelines
+requests
+reportlab
+pypdf
