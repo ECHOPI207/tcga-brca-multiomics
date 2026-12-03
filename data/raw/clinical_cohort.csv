@@ -1,0 +1,196 @@
+case_id,age_at_index,gender,race,vital_status,days_to_death,age_at_diagnosis_days,stage,days_to_last_follow_up,primary_diagnosis,tumor_grade,pam50,er_status,pr_status,her2_status,os_days,os_event
+TCGA-A7-A0DA,62.0,,white,Alive,,22708.0,Stage IIA,1085.0,"Infiltrating duct carcinoma, NOS",,Basal,Negative,Negative,Negative,1085.0,0
+TCGA-BH-A0BD,47.0,,white,Alive,,17275.0,Stage IIA,554.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Positive,Negative,554.0,0
+TCGA-GM-A2DO,54.0,,black or african american,Alive,,,Stage 0,2596.0,"Lobular carcinoma in situ, NOS",,LumB,Positive,Positive,Negative,2596.0,0
+TCGA-A2-A0D4,37.0,,black or african american,Alive,,13805.0,Stage IIB,767.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Positive,Negative,767.0,0
+TCGA-B6-A0IK,63.0,,white,Dead,571.0,23639.0,,571.0,"Infiltrating duct carcinoma, NOS",,Her2,Negative,Negative,,571.0,1
+TCGA-A2-A0YM,67.0,,white,Alive,,24831.0,Stage IIA,965.0,"Infiltrating duct carcinoma, NOS",,Basal,Negative,Negative,,965.0,0
+TCGA-OL-A5RY,52.0,,black or african american,Alive,,19216.0,Stage IIA,752.0,"Infiltrating duct carcinoma, NOS",,Normal,Positive,Negative,,752.0,0
+TCGA-D8-A1XT,61.0,,white,Alive,,22448.0,Stage IIA,506.0,"Infiltrating duct carcinoma, NOS",,Her2,Negative,Negative,Positive,506.0,0
+TCGA-E9-A1NA,58.0,,white,Alive,,21397.0,Stage IIA,1112.0,Infiltrating duct and lobular carcinoma,,LumB,Positive,Positive,Positive,1112.0,0
+TCGA-A2-A259,70.0,,black or african american,Alive,,25666.0,Stage I,1596.0,"Infiltrating duct carcinoma, NOS",,LumA,Positive,Positive,Negative,1596.0,0
+TCGA-E2-A1IO,37.0,,white,Alive,,13671.0,Stage I,1855.0,"Infiltrating duct carcinoma, NOS",,LumA,Positive,Positive,Equivocal,1855.0,0
+TCGA-C8-A8HP,59.0,,asian,Alive,,21613.0,Stage IIIA,396.0,"Metaplastic carcinoma, NOS",,Her2,Negative,Negative,Positive,396.0,0
+TCGA-AN-A03Y,66.0,,white,Alive,,24232.0,Stage IIA,10.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Positive,Negative,10.0,0
+TCGA-BH-A0DO,78.0,,white,Alive,,,Stage IIA,1644.0,"Infiltrating duct carcinoma, NOS",,LumA,Positive,Positive,Negative,1644.0,0
+TCGA-A2-A0YG,63.0,,white,Alive,,23058.0,Stage IIIC,666.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Positive,Positive,666.0,0
+TCGA-D8-A1JG,62.0,,white,Alive,,22878.0,Stage IIA,1612.0,"Infiltrating duct carcinoma, NOS",,Her2,Negative,Negative,Equivocal,1612.0,0
+TCGA-BH-A1FU,44.0,,white,Dead,1688.0,16174.0,Stage IA,1688.0,"Infiltrating duct carcinoma, NOS",,Normal,Negative,Negative,,1688.0,1
+TCGA-A2-A0CX,52.0,,white,Alive,,19152.0,Stage IIA,1728.0,"Infiltrating duct carcinoma, NOS",,Her2,Positive,Negative,Positive,1728.0,0
+TCGA-AR-A0TZ,43.0,,white,Dead,3262.0,17033.0,,3262.0,Not Reported,,LumA,Positive,Positive,Equivocal,3262.0,1
+TCGA-A1-A0SH,39.0,,white,Alive,,14595.0,Stage IIA,1437.0,"Infiltrating duct carcinoma, NOS",,LumA,Negative,Positive,Equivocal,1437.0,0
+TCGA-B6-A0RQ,68.0,,white,Dead,4267.0,25010.0,Stage IIB,4267.0,"Lobular carcinoma, NOS",,Normal,Positive,Positive,,4267.0,1
+TCGA-C8-A12V,55.0,,asian,Alive,,20346.0,Stage IIA,385.0,"Infiltrating duct carcinoma, NOS",,Basal,Negative,Negative,Negative,385.0,0
+TCGA-A2-A1G6,50.0,,white,Alive,,18514.0,Stage IIIA,501.0,"Infiltrating duct carcinoma, NOS",,Normal,Negative,Negative,Negative,501.0,0
+TCGA-EW-A1J2,50.0,,black or african american,Alive,,18558.0,,403.0,"Lobular carcinoma, NOS",,LumA,Positive,Positive,Negative,403.0,0
+TCGA-B6-A0RT,39.0,,white,Alive,,14374.0,Stage IIIA,2721.0,"Infiltrating duct carcinoma, NOS",,Basal,Negative,Negative,,2721.0,0
+TCGA-BH-A0AV,52.0,,black or african american,Alive,,19314.0,Stage I,1820.0,"Infiltrating duct carcinoma, NOS",,Basal,Negative,Negative,,1820.0,0
+TCGA-AC-A23E,50.0,,white,Alive,,18500.0,Stage IIB,698.0,"Infiltrating duct carcinoma, NOS",,LumA,Positive,Positive,,698.0,0
+TCGA-A2-A0EQ,64.0,,black or african american,Alive,,23543.0,Stage IIA,2426.0,"Infiltrating duct carcinoma, NOS",,Her2,Negative,Negative,Positive,2426.0,0
+TCGA-OL-A5RZ,57.0,,black or african american,Alive,,21038.0,Stage IA,679.0,"Infiltrating duct carcinoma, NOS",,Her2,Positive,Negative,,679.0,0
+TCGA-LD-A9QF,73.0,,black or african american,Alive,,26869.0,Stage IA,323.0,"Infiltrating duct carcinoma, NOS",,Normal,Negative,Negative,Positive,323.0,0
+TCGA-BH-A0BQ,39.0,,white,Alive,,14494.0,Stage I,2255.0,"Infiltrating duct carcinoma, NOS",,LumA,Positive,Positive,Positive,2255.0,0
+TCGA-EW-A1IW,80.0,,white,Alive,,29529.0,Stage IIB,371.0,"Lobular carcinoma, NOS",,LumA,Positive,Positive,Positive,371.0,0
+TCGA-AC-A8OR,75.0,,white,Alive,,27605.0,Stage IA,40.0,Mucinous adenocarcinoma,,LumA,Positive,Positive,Negative,40.0,0
+TCGA-AC-A2FK,45.0,,white,Alive,,16627.0,Stage IIIC,2650.0,"Lobular carcinoma, NOS",,Normal,Positive,Positive,,2650.0,0
+TCGA-AR-A24X,52.0,,white,Alive,,19030.0,Stage IIA,3004.0,Infiltrating duct and lobular carcinoma,,LumA,Positive,Positive,Equivocal,3004.0,0
+TCGA-A2-A0CV,41.0,,asian,Alive,,15289.0,Stage IIB,3011.0,"Infiltrating duct carcinoma, NOS",,LumA,Positive,Positive,Negative,3011.0,0
+TCGA-D8-A1X7,40.0,,white,Alive,,14858.0,Stage IIA,509.0,Intraductal papillary adenocarcinoma with invasion,,LumB,Positive,Positive,Negative,509.0,0
+TCGA-E9-A229,37.0,,white,Alive,,13817.0,Stage IA,1148.0,"Infiltrating duct carcinoma, NOS",,LumA,,,,1148.0,0
+TCGA-E2-A1L6,44.0,,white,Alive,,16403.0,Stage IIA,1648.0,"Infiltrating duct carcinoma, NOS",,LumA,Positive,Positive,Negative,1648.0,0
+TCGA-E2-A1LB,41.0,,black or african american,Alive,,15283.0,Stage IIB,2306.0,"Infiltrating duct carcinoma, NOS",,Her2,Negative,Negative,Positive,2306.0,0
+TCGA-EW-A6SB,62.0,,black or african american,Alive,,22844.0,Stage II,760.0,"Infiltrating duct carcinoma, NOS",,Basal,Negative,Negative,Negative,760.0,0
+TCGA-PL-A8LZ,29.0,,black or african american,Alive,,10869.0,Stage IIIB,302.0,"Infiltrating duct carcinoma, NOS",,Basal,,,,302.0,0
+TCGA-A7-A2KD,53.0,,black or african american,Alive,,19563.0,Stage IIIA,679.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Positive,Positive,679.0,0
+TCGA-AR-A24S,61.0,,white,Alive,,22587.0,Stage I,2976.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Positive,Negative,2976.0,0
+TCGA-B6-A0RS,38.0,,white,Dead,3063.0,14134.0,Stage IIA,3063.0,"Infiltrating duct carcinoma, NOS",,Her2,Negative,Negative,,3063.0,1
+TCGA-A7-A3RF,79.0,,white,Alive,,29358.0,,408.0,Mucinous adenocarcinoma,,LumA,Positive,Positive,Negative,408.0,0
+TCGA-AO-A0JE,53.0,,black or african american,Alive,,19516.0,Stage IIIA,2335.0,"Infiltrating duct carcinoma, NOS",,Her2,Negative,Negative,Positive,2335.0,0
+TCGA-AR-A2LH,55.0,,white,Dead,616.0,20722.0,,616.0,Not Reported,,Normal,Negative,Negative,Equivocal,616.0,1
+TCGA-PL-A8LY,30.0,,black or african american,Alive,,11199.0,Stage IIB,8.0,"Infiltrating duct carcinoma, NOS",,Normal,,,,8.0,0
+TCGA-D8-A1JA,60.0,,white,Alive,,21918.0,,502.0,"Infiltrating duct carcinoma, NOS",,Her2,Negative,Negative,Positive,502.0,0
+TCGA-AN-A04C,51.0,,white,Alive,,18851.0,Stage IIB,54.0,"Infiltrating duct carcinoma, NOS",,Her2,Negative,Negative,Positive,54.0,0
+TCGA-E9-A1RD,67.0,,white,Alive,,24719.0,Stage IIA,34.0,"Infiltrating duct carcinoma, NOS",,LumA,,,,34.0,0
+TCGA-AR-A1AO,47.0,,white,Alive,,17332.0,Stage IIA,2618.0,"Infiltrating duct carcinoma, NOS",,Normal,Positive,Negative,Negative,2618.0,0
+TCGA-E9-A1RH,63.0,,white,Alive,,23224.0,Stage IIA,1417.0,"Infiltrating duct carcinoma, NOS",,Her2,,,,1417.0,0
+TCGA-AR-A2LQ,59.0,,white,Alive,,21865.0,Stage IIB,1233.0,"Lobular carcinoma, NOS",,Normal,Positive,Positive,Negative,1233.0,0
+TCGA-AR-A1AQ,49.0,,white,Alive,,18109.0,Stage IIA,3021.0,"Infiltrating duct carcinoma, NOS",,Basal,Negative,Negative,Equivocal,3021.0,0
+TCGA-V7-A7HQ,75.0,,black or african american,Alive,,27684.0,Stage IIIA,2033.0,"Infiltrating duct carcinoma, NOS",,LumA,Positive,Positive,,2033.0,0
+TCGA-A8-A0A7,57.0,,not reported,Alive,,20940.0,Stage IIB,30.0,"Lobular carcinoma, NOS",,Her2,Negative,Negative,Positive,30.0,0
+TCGA-LL-A5YO,50.0,,black or african american,Alive,,18354.0,Stage IA,440.0,"Infiltrating duct carcinoma, NOS",,Her2,Negative,Negative,Negative,440.0,0
+TCGA-EW-A1P7,59.0,,white,Alive,,21750.0,Stage IIA,915.0,"Infiltrating duct carcinoma, NOS",,Normal,Negative,Negative,Equivocal,915.0,0
+TCGA-A2-A3XZ,46.0,,black or african american,Alive,,16978.0,Stage I,1532.0,"Infiltrating duct carcinoma, NOS",,Her2,Negative,Negative,Positive,1532.0,0
+TCGA-LL-A73Z,55.0,,black or african american,Dead,227.0,20118.0,Stage IV,227.0,"Infiltrating duct carcinoma, NOS",,Normal,Positive,Positive,Equivocal,227.0,1
+TCGA-C8-A12O,50.0,,asian,Alive,,18506.0,Stage IIA,385.0,"Infiltrating duct carcinoma, NOS",,LumA,Positive,Positive,Negative,385.0,0
+TCGA-BH-A0HY,60.0,,white,Alive,,22179.0,Stage I,1545.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Negative,Positive,1545.0,0
+TCGA-BH-A0W4,46.0,,white,Alive,,16911.0,Stage IIA,759.0,"Infiltrating duct carcinoma, NOS",,LumA,Positive,Positive,Negative,759.0,0
+TCGA-B6-A0RE,61.0,,black or african american,Alive,,22449.0,Stage X,7777.0,"Infiltrating duct carcinoma, NOS",,Basal,Negative,Negative,,7777.0,0
+TCGA-E2-A150,48.0,,white,Alive,,17580.0,Stage IIA,1935.0,"Infiltrating duct carcinoma, NOS",,Basal,Negative,Negative,Negative,1935.0,0
+TCGA-EW-A1PA,59.0,,white,Alive,,21837.0,Stage IIB,575.0,"Infiltrating duct carcinoma, NOS",,LumA,Positive,Positive,Negative,575.0,0
+TCGA-BH-A0E2,49.0,,black or african american,Alive,,18152.0,Stage IIIA,435.0,"Infiltrating duct carcinoma, NOS",,LumA,Positive,Positive,Negative,435.0,0
+TCGA-AO-A12D,43.0,,white,Alive,,15774.0,Stage IIA,2515.0,"Infiltrating duct carcinoma, NOS",,Her2,Negative,Negative,Positive,2515.0,0
+TCGA-BH-A0B7,42.0,,white,Alive,,15593.0,Stage IIB,2559.0,"Infiltrating duct carcinoma, NOS",,Her2,Positive,Positive,Positive,2559.0,0
+TCGA-AC-A3YI,74.0,,white,Alive,,27143.0,Stage IIIC,707.0,"Lobular carcinoma, NOS",,Normal,Positive,Positive,Positive,707.0,0
+TCGA-BH-A8FZ,58.0,,white,Alive,,21343.0,Stage IA,574.0,"Lobular carcinoma, NOS",,Normal,Positive,Positive,Equivocal,574.0,0
+TCGA-BH-A0BG,73.0,,white,Alive,,26988.0,Stage I,1871.0,"Infiltrating duct carcinoma, NOS",,Basal,Negative,Negative,Negative,1871.0,0
+TCGA-EW-A1P4,43.0,,white,Alive,,15989.0,Stage IIA,907.0,"Medullary carcinoma, NOS",,Basal,Negative,Negative,Negative,907.0,0
+TCGA-E9-A248,51.0,,white,Alive,,18684.0,Stage IIA,59.0,"Infiltrating duct carcinoma, NOS",,Her2,,,,59.0,0
+TCGA-EW-A2FR,59.0,,black or african american,Alive,,21628.0,Stage IIIC,1673.0,"Infiltrating duct carcinoma, NOS",,Her2,Negative,Negative,Equivocal,1673.0,0
+TCGA-A7-A26I,65.0,,white,Alive,,,,661.0,"Basal cell carcinoma, NOS",,Basal,Negative,Negative,Equivocal,661.0,0
+TCGA-GM-A2DD,53.0,,white,Alive,,,Stage I,2282.0,"Infiltrating duct carcinoma, NOS",,Normal,Negative,Negative,Equivocal,2282.0,0
+TCGA-D8-A1XW,53.0,,white,Alive,,19478.0,Stage IIA,1309.0,"Infiltrating duct carcinoma, NOS",,Normal,Negative,Positive,Negative,1309.0,0
+TCGA-EW-A1PB,70.0,,black or african american,Alive,,25770.0,Stage IIIA,608.0,"Infiltrating duct carcinoma, NOS",,Basal,Negative,Negative,Negative,608.0,0
+TCGA-D8-A1JL,72.0,,white,Alive,,26484.0,Stage IIA,611.0,"Infiltrating duct carcinoma, NOS",,Basal,Negative,Negative,Negative,611.0,0
+TCGA-A2-A25A,44.0,,white,Alive,,,Stage 0,3276.0,"Lobular carcinoma in situ, NOS",,Normal,Positive,Positive,Equivocal,3276.0,0
+TCGA-A8-A08X,42.0,,not reported,Alive,,15705.0,Stage IIIC,1308.0,"Infiltrating duct carcinoma, NOS",,Her2,Negative,Negative,Positive,1308.0,0
+TCGA-E2-A1LI,57.0,,white,Alive,,21064.0,Stage IIB,3121.0,"Infiltrating duct carcinoma, NOS",,Basal,Negative,Negative,Equivocal,3121.0,0
+TCGA-A2-A0SV,63.0,,white,Dead,825.0,23126.0,Stage IV,825.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Positive,Equivocal,825.0,1
+TCGA-A8-A06Q,63.0,,not reported,Alive,,23164.0,Stage IIIA,31.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Positive,Negative,31.0,0
+TCGA-A2-A3XV,46.0,,black or african american,Alive,,16971.0,Stage IIA,996.0,"Infiltrating duct carcinoma, NOS",,Her2,Positive,Negative,Equivocal,996.0,0
+TCGA-AR-A24T,46.0,,white,Alive,,17135.0,Stage IIIC,3202.0,"Lobular carcinoma, NOS",,LumA,Positive,Positive,Equivocal,3202.0,0
+TCGA-3C-AALI,50.0,,black or african american,Alive,,18538.0,Stage IIB,4005.0,"Infiltrating duct carcinoma, NOS",,Her2,Positive,Positive,Positive,4005.0,0
+TCGA-BH-A18P,60.0,,white,Dead,921.0,22222.0,Stage I,921.0,"Infiltrating duct carcinoma, NOS",,Her2,Positive,Negative,Positive,921.0,1
+TCGA-EW-A1P1,68.0,,white,Alive,,25937.0,,1210.0,"Infiltrating duct carcinoma, NOS",,Normal,Negative,Negative,Equivocal,1210.0,0
+TCGA-AO-A0J2,41.0,,white,Alive,,15324.0,Stage IA,997.0,"Infiltrating duct carcinoma, NOS",,Her2,Negative,Negative,Equivocal,997.0,0
+TCGA-A1-A0SB,70.0,,white,Alive,,25833.0,Stage I,259.0,Adenoid cystic carcinoma,,Normal,Positive,Negative,Negative,259.0,0
+TCGA-AO-A03O,69.0,,black or african american,Dead,2483.0,25362.0,Stage IIA,2483.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Positive,Negative,2483.0,1
+TCGA-E2-A14Z,64.0,,white,Dead,563.0,23870.0,,563.0,"Infiltrating duct carcinoma, NOS",,LumA,Positive,Positive,Negative,563.0,1
+TCGA-E9-A6HE,45.0,,white,Alive,,16697.0,Stage IIIC,847.0,"Lobular carcinoma, NOS",,LumA,Positive,Positive,Negative,847.0,0
+TCGA-AO-A0JD,59.0,,white,Alive,,21831.0,Stage IIIA,2190.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Positive,Negative,2190.0,0
+TCGA-B6-A0RH,51.0,,black or african american,Dead,6456.0,20924.0,,6456.0,"Infiltrating duct carcinoma, NOS",,Her2,Positive,Positive,,6456.0,1
+TCGA-B6-A0RM,57.0,,black or african american,Dead,2373.0,21047.0,Stage X,2373.0,"Infiltrating duct carcinoma, NOS",,LumA,Positive,Positive,,2373.0,1
+TCGA-OL-A5D6,71.0,,black or african american,Dead,1104.0,26052.0,Stage IIA,1104.0,"Infiltrating duct carcinoma, NOS",,Normal,Negative,Negative,,1104.0,1
+TCGA-BH-A18Q,56.0,,white,Dead,1692.0,20675.0,Stage IIB,1692.0,"Infiltrating duct carcinoma, NOS",,Basal,Negative,Negative,Positive,1692.0,1
+TCGA-C8-A8HR,49.0,,asian,Alive,,17921.0,Stage IIIA,408.0,"Lobular carcinoma, NOS",,Normal,,,,408.0,0
+TCGA-D8-A1JF,79.0,,white,Alive,,29199.0,Stage IIIA,366.0,"Infiltrating duct carcinoma, NOS",,Her2,Negative,Negative,Negative,366.0,0
+TCGA-AO-A03T,42.0,,white,Alive,,15540.0,Stage IIB,2124.0,"Infiltrating duct carcinoma, NOS",,Normal,Positive,Positive,Negative,2124.0,0
+TCGA-BH-A0EE,68.0,,white,Alive,,24850.0,Stage IIB,943.0,"Infiltrating duct carcinoma, NOS",,Her2,Negative,Negative,Positive,943.0,0
+TCGA-E2-A15K,58.0,,white,Alive,,21514.0,Stage IIB,275.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Positive,Equivocal,275.0,0
+TCGA-BH-A0EB,69.0,,white,Alive,,25259.0,Stage IA,745.0,"Infiltrating duct carcinoma, NOS",,LumA,Positive,Positive,Equivocal,745.0,0
+TCGA-BH-A1FD,68.0,,white,Dead,1009.0,24940.0,Stage I,1009.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Positive,Negative,1009.0,1
+TCGA-C8-A134,52.0,,asian,Alive,,19010.0,Stage IIA,383.0,"Infiltrating duct carcinoma, NOS",,Basal,Negative,Negative,Equivocal,383.0,0
+TCGA-AN-A0AK,76.0,,white,Alive,,27977.0,Stage IIA,224.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Negative,Positive,224.0,0
+TCGA-B6-A0X5,61.0,,black or african american,Dead,2097.0,22380.0,Stage IIB,2097.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Positive,,2097.0,1
+TCGA-A7-A0DB,56.0,,white,Alive,,20570.0,Stage IIA,1007.0,"Infiltrating duct carcinoma, NOS",,LumA,Positive,Positive,Negative,1007.0,0
+TCGA-BH-A28Q,46.0,,white,Alive,,16882.0,Stage IIB,1119.0,"Lobular carcinoma, NOS",,LumA,Positive,Positive,Negative,1119.0,0
+TCGA-AR-A252,50.0,,white,Alive,,18611.0,Stage I,2838.0,"Infiltrating duct carcinoma, NOS",,LumA,Positive,Positive,Negative,2838.0,0
+TCGA-AC-A7VB,51.0,,black or african american,Alive,,18806.0,Stage IIA,250.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Negative,,250.0,0
+TCGA-E2-A152,56.0,,white,Alive,,20705.0,Stage I,2128.0,"Infiltrating duct carcinoma, NOS",,Her2,Positive,Negative,Positive,2128.0,0
+TCGA-D8-A1XL,34.0,,white,Alive,,12668.0,Stage IIB,606.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Positive,Equivocal,606.0,0
+TCGA-AR-A256,45.0,,white,Dead,2854.0,18282.0,,2854.0,"Infiltrating duct carcinoma, NOS",,Basal,Negative,Negative,Negative,2854.0,1
+TCGA-A2-A1G4,71.0,,white,Alive,,25966.0,Stage IIIA,595.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Positive,Negative,595.0,0
+TCGA-AO-A1KO,46.0,,white,Alive,,16817.0,Stage IIB,622.0,"Lobular carcinoma, NOS",,Normal,Positive,Positive,Negative,622.0,0
+TCGA-EW-A1PG,53.0,,white,Alive,,19464.0,Stage IIB,1051.0,"Lobular carcinoma, NOS",,Normal,Positive,Positive,Equivocal,1051.0,0
+TCGA-BH-A0AW,56.0,,white,Alive,,20468.0,Stage IIA,622.0,"Infiltrating duct carcinoma, NOS",,Her2,Positive,Negative,Positive,622.0,0
+TCGA-E2-A15T,65.0,,white,Alive,,24054.0,Stage IIA,1563.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Positive,Equivocal,1563.0,0
+TCGA-AN-A0FL,62.0,,white,Alive,,22805.0,Stage IIA,231.0,"Infiltrating duct carcinoma, NOS",,Basal,Negative,Negative,Positive,231.0,0
+TCGA-A7-A6VY,48.0,,black or african american,Alive,,17640.0,Stage IIB,266.0,"Infiltrating duct carcinoma, NOS",,Basal,Negative,Negative,Negative,266.0,0
+TCGA-C8-A1HG,50.0,,asian,Alive,,,Stage IIA,345.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Positive,Negative,345.0,0
+TCGA-A2-A3XW,42.0,,black or african american,Alive,,15670.0,Stage IIB,1712.0,"Infiltrating duct carcinoma, NOS",,Normal,Positive,Negative,Negative,1712.0,0
+TCGA-E2-A1BD,53.0,,white,Alive,,19627.0,Stage IIA,1133.0,"Infiltrating duct carcinoma, NOS",,LumA,Positive,Positive,Equivocal,1133.0,0
+TCGA-B6-A1KN,57.0,,white,Alive,,21183.0,Stage IIIB,4233.0,"Infiltrating duct carcinoma, NOS",,LumB,Negative,Negative,,4233.0,0
+TCGA-D8-A1Y2,71.0,,white,Alive,,26021.0,Stage IIA,433.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Positive,,433.0,0
+TCGA-E9-A1NF,60.0,,white,Dead,1072.0,22071.0,,1072.0,Infiltrating duct and lobular carcinoma,,LumB,Positive,Positive,Negative,1072.0,1
+TCGA-BH-A208,48.0,,white,Dead,1759.0,17715.0,Stage IIB,1759.0,"Infiltrating duct carcinoma, NOS",,Normal,,,,1759.0,1
+TCGA-B6-A0WX,40.0,,black or african american,Dead,639.0,14784.0,Stage IIIA,639.0,"Lobular carcinoma, NOS",,Basal,Negative,Negative,,639.0,1
+TCGA-A2-A0CL,37.0,,black or african american,Alive,,13556.0,Stage IIIA,3015.0,"Infiltrating duct carcinoma, NOS",,Normal,Positive,Positive,Negative,3015.0,0
+TCGA-E2-A108,64.0,,white,Alive,,23530.0,Stage IIIA,837.0,"Infiltrating duct carcinoma, NOS",,Normal,Positive,Positive,Negative,837.0,0
+TCGA-A8-A08P,70.0,,not reported,Alive,,25598.0,Stage IIIA,943.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Positive,Positive,943.0,0
+TCGA-C8-A278,61.0,,asian,Alive,,22598.0,Stage IIIA,297.0,"Infiltrating duct carcinoma, NOS",,Her2,Negative,Negative,Positive,297.0,0
+TCGA-AN-A0AS,70.0,,white,Alive,,25658.0,Stage IIIA,10.0,"Infiltrating duct carcinoma, NOS",,LumA,Positive,Negative,Negative,10.0,0
+TCGA-BH-A0H0,69.0,,white,Alive,,25223.0,Stage IA,461.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Positive,Negative,461.0,0
+TCGA-BH-A6R9,61.0,,white,Alive,,22325.0,Stage IIA,160.0,"Metaplastic carcinoma, NOS",,Normal,Negative,Positive,Negative,160.0,0
+TCGA-C8-A12L,67.0,,asian,Alive,,24710.0,Stage IIA,363.0,"Infiltrating duct carcinoma, NOS",,Her2,Negative,Negative,Equivocal,363.0,0
+TCGA-UU-A93S,63.0,,black or african american,Dead,116.0,23278.0,Stage IV,116.0,"Infiltrating duct carcinoma, NOS",,Her2,Negative,Negative,Positive,116.0,1
+TCGA-AO-A1KS,69.0,,white,Alive,,25230.0,Stage IIA,350.0,"Lobular carcinoma, NOS",,LumB,Positive,Positive,Equivocal,350.0,0
+TCGA-A7-A26G,50.0,,black or african american,Alive,,18362.0,Stage IIA,722.0,"Metaplastic carcinoma, NOS",,Basal,Negative,Negative,Negative,722.0,0
+TCGA-AC-A62X,72.0,,black or african american,Alive,,26627.0,Stage IIA,417.0,"Infiltrating duct carcinoma, NOS",,Basal,Positive,Negative,,417.0,0
+TCGA-A8-A082,58.0,,not reported,Alive,,21338.0,Stage IIB,549.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Positive,Negative,549.0,0
+TCGA-AR-A251,51.0,,white,Alive,,18771.0,Stage IIIA,3030.0,"Infiltrating duct carcinoma, NOS",,Basal,Positive,Negative,Equivocal,3030.0,0
+TCGA-A8-A07P,68.0,,not reported,Alive,,24929.0,Stage IIB,334.0,"Infiltrating duct carcinoma, NOS",,LumA,Positive,Positive,Positive,334.0,0
+TCGA-C8-A1HK,53.0,,asian,Alive,,,Stage IIB,366.0,"Infiltrating duct carcinoma, NOS",,Her2,Negative,Negative,Positive,366.0,0
+TCGA-C8-A12Q,78.0,,asian,Dead,385.0,,,385.0,"Infiltrating duct carcinoma, NOS",,Her2,Negative,Negative,Positive,385.0,1
+TCGA-A2-A0T2,66.0,,white,Dead,255.0,24235.0,Stage IV,255.0,"Infiltrating duct carcinoma, NOS",,Basal,Negative,Negative,Negative,255.0,1
+TCGA-E9-A1NC,61.0,,white,Alive,,22355.0,Stage IIB,1203.0,Infiltrating duct and lobular carcinoma,,Basal,Negative,Positive,Positive,1203.0,0
+TCGA-E2-A1B6,44.0,,white,Alive,,16370.0,Stage IIA,867.0,"Infiltrating duct carcinoma, NOS",,Basal,Negative,Negative,Equivocal,867.0,0
+TCGA-A2-A0YK,61.0,,white,Alive,,22625.0,Stage IIA,588.0,"Lobular carcinoma, NOS",,Normal,Positive,Negative,Negative,588.0,0
+TCGA-OL-A97C,67.0,,black or african american,Alive,,24735.0,Stage IIB,275.0,"Phyllodes tumor, malignant",,Normal,Negative,Negative,,275.0,0
+TCGA-A8-A06X,77.0,,not reported,Dead,943.0,28338.0,Stage IIB,943.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Negative,Positive,943.0,1
+TCGA-C8-A135,64.0,,asian,Alive,,23667.0,Stage IIB,393.0,"Infiltrating duct carcinoma, NOS",,Her2,Negative,Negative,Positive,393.0,0
+TCGA-BH-A0AU,45.0,,white,Alive,,16688.0,Stage IIA,1914.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Positive,Positive,1914.0,0
+TCGA-A8-A09D,47.0,,not reported,Alive,,17440.0,Stage IIB,1522.0,"Infiltrating duct carcinoma, NOS",,LumA,Positive,Positive,Negative,1522.0,0
+TCGA-E2-A10C,54.0,,white,Alive,,19849.0,Stage IIB,1220.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Positive,Negative,1220.0,0
+TCGA-A2-A04Y,53.0,,white,Alive,,19533.0,Stage IIB,1099.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Positive,Negative,1099.0,0
+TCGA-OL-A6VO,43.0,,black or african american,Alive,,15780.0,Stage IA,858.0,"Infiltrating duct carcinoma, NOS",,Basal,Negative,Negative,Negative,858.0,0
+TCGA-A8-A09M,75.0,,not reported,Alive,,27455.0,Stage IIIC,1006.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Positive,Negative,1006.0,0
+TCGA-B6-A0RU,40.0,,white,Alive,,17996.0,,8605.0,Not Reported,,Basal,Negative,Negative,,8605.0,0
+TCGA-A8-A0A1,84.0,,not reported,Alive,,30742.0,Stage IIA,365.0,"Lobular carcinoma, NOS",,LumA,Positive,Positive,Negative,365.0,0
+TCGA-AN-A0FS,55.0,,white,Alive,,20352.0,Stage IA,210.0,"Infiltrating duct carcinoma, NOS",,LumA,Positive,Negative,Positive,210.0,0
+TCGA-HN-A2NL,56.0,,not reported,Alive,,20483.0,Stage IIA,79.0,"Lobular carcinoma, NOS",,Basal,Negative,Negative,Negative,79.0,0
+TCGA-GM-A3XL,49.0,,black or african american,Alive,,18171.0,Stage IIA,2108.0,"Infiltrating duct carcinoma, NOS",,Basal,Negative,Negative,,2108.0,0
+TCGA-AN-A0AM,56.0,,white,Alive,,20713.0,Stage IIA,5.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Negative,Negative,5.0,0
+TCGA-LL-A440,61.0,,white,Alive,,22515.0,Stage 0,759.0,"Intraductal carcinoma, noninfiltrating, NOS",,LumA,Positive,Positive,Equivocal,759.0,0
+TCGA-C8-A137,34.0,,asian,Alive,,12729.0,Stage IIB,379.0,"Infiltrating duct carcinoma, NOS",,Her2,Negative,Negative,Positive,379.0,0
+TCGA-AO-A0JB,50.0,,white,Alive,,18561.0,Stage IIIA,1542.0,"Infiltrating duct carcinoma, NOS",,Normal,Positive,Positive,Negative,1542.0,0
+TCGA-AQ-A04H,61.0,,white,Alive,,22539.0,Stage IIIA,754.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Positive,,754.0,0
+TCGA-AO-A125,72.0,,black or african american,Alive,,26466.0,Stage IIA,3456.0,"Papillary carcinoma, NOS",,LumA,Positive,Positive,Negative,3456.0,0
+TCGA-BH-A42U,80.0,,black or african american,Alive,,29330.0,Stage IIA,3364.0,"Lobular carcinoma, NOS",,Normal,Negative,Negative,Negative,3364.0,0
+TCGA-AO-A03U,31.0,,white,Dead,1793.0,12968.0,,1793.0,Not Reported,,Normal,Negative,Negative,Negative,1793.0,1
+TCGA-A2-A0D1,76.0,,white,Alive,,28084.0,Stage IIA,1051.0,"Infiltrating duct carcinoma, NOS",,Her2,Negative,Negative,Positive,1051.0,0
+TCGA-B6-A0IJ,42.0,,black or african american,Alive,,15625.0,Stage IIB,7106.0,"Infiltrating duct carcinoma, NOS",,Basal,Positive,Positive,,7106.0,0
+TCGA-A7-A4SD,52.0,,black or african american,Alive,,19131.0,Stage IIA,441.0,"Infiltrating duct carcinoma, NOS",,Basal,Negative,Negative,Equivocal,441.0,0
+TCGA-AO-A03R,57.0,,white,Alive,,20930.0,Stage IIB,2091.0,"Infiltrating duct carcinoma, NOS",,Normal,Positive,Positive,Negative,2091.0,0
+TCGA-AN-A0FK,88.0,,white,Alive,,32462.0,Stage IIIB,213.0,"Infiltrating duct carcinoma, NOS",,LumA,Positive,Positive,Positive,213.0,0
+TCGA-AR-A24N,54.0,,white,Alive,,19989.0,Stage I,3035.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Positive,Equivocal,3035.0,0
+TCGA-BH-A0E0,38.0,,white,Alive,,14175.0,Stage IIIC,134.0,"Infiltrating duct carcinoma, NOS",,Basal,Negative,Negative,Negative,134.0,0
+TCGA-A2-A04U,47.0,,white,Alive,,17474.0,Stage IIA,2654.0,"Infiltrating duct carcinoma, NOS",,Basal,Negative,Negative,Negative,2654.0,0
+TCGA-AR-A24U,47.0,,white,Alive,,17523.0,Stage IIA,3128.0,"Infiltrating duct carcinoma, NOS",,Her2,Negative,Negative,Positive,3128.0,0
+TCGA-EW-A1J6,70.0,,white,Alive,,25830.0,Stage I,875.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Positive,Negative,875.0,0
+TCGA-E2-A14R,62.0,,white,Alive,,22686.0,Stage IIA,1174.0,"Infiltrating duct carcinoma, NOS",,Basal,Negative,Negative,Negative,1174.0,0
+TCGA-BH-A0AZ,47.0,,white,Alive,,17465.0,Stage IIIA,1919.0,"Infiltrating duct carcinoma, NOS",,LumA,Positive,Positive,Negative,1919.0,0
+TCGA-BH-A0HX,54.0,,white,Alive,,19900.0,Stage IIB,829.0,"Infiltrating duct carcinoma, NOS",,LumA,Positive,Positive,Negative,829.0,0
+TCGA-AN-A0FX,52.0,,white,Alive,,19309.0,Stage IIA,10.0,"Infiltrating duct carcinoma, NOS",,Basal,Negative,Negative,Positive,10.0,0
+TCGA-BH-A0W3,58.0,,white,Alive,,21369.0,Stage IIA,728.0,"Infiltrating duct carcinoma, NOS",,LumB,Positive,Positive,Equivocal,728.0,0
+TCGA-D8-A27F,40.0,,white,Alive,,14731.0,Stage IIA,488.0,"Infiltrating duct carcinoma, NOS",,Basal,Negative,Negative,Negative,488.0,0
+TCGA-E9-A1N8,48.0,,white,Alive,,17652.0,Stage IIA,1039.0,"Infiltrating duct carcinoma, NOS",,Basal,Negative,,Negative,1039.0,0
+TCGA-EW-A1OV,56.0,,white,Alive,,20764.0,Stage IIB,789.0,"Infiltrating duct carcinoma, NOS",,Her2,Negative,Negative,Negative,789.0,0

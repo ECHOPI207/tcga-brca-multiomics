@@ -1,0 +1,13 @@
+{
+ "gdc_cases_total": 1098,
+ "star_files_total": 1231,
+ "maf_files_total": 992,
+ "selected_tumors": 195,
+ "selected_normals": 50,
+ "selected_mafs": 183,
+ "sampling": "PAM50-stratified, up to 40/subtype, seeded shuffle seed=42; normals up to 50",
+ "sources": [
+  "GDC API (clinical, STAR counts, masked MAF)",
+  "TCGA PanCancer Atlas clinical files via cBioPortal datahub (PAM50 SUBTYPE, ER/PR/HER2 IHC)"
+ ]
+}
