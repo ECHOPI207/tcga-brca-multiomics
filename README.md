@@ -1,5 +1,7 @@
 # TCGA-BRCA Multi-Omics Analysis
 
+[![CI](https://github.com/ECHOPI207/tcga-brca-multiomics/actions/workflows/ci.yml/badge.svg)](https://github.com/ECHOPI207/tcga-brca-multiomics/actions/workflows/ci.yml)
+
 195 tumours vs 50 normals: 6,848 differentially expressed genes — and a survival result reported as underpowered, because it is.
 
 ## What it does
