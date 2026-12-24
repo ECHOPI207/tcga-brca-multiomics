@@ -1,0 +1,4 @@
+model,design,samples,significant,kept_from_baseline,new_vs_baseline
+baseline,~sample_type,245,6848,6848,0
+site-adjusted,~tss + sample_type,113,6366,5582,784
+matched pairs,~case_id + sample_type,30,6530,4534,1996

@@ -68,3 +68,56 @@ def test_clinical_cohort():
                                "figures/subtype_expression.png", "tables/cohort_summary.csv"])
 def test_deliverable_exists(f):
     assert (HERE / f).exists(), f"deliverable {f} exists"
+
+
+# --- the tumour-vs-normal contrast and its confounding -------------------
+# The baseline design cannot separate a tumour effect from a tissue source
+# site effect. These tests pin what the refits found, so the headline gene
+# count cannot drift back to being quoted on its own.
+
+@pytest.fixture(scope="module")
+def confounding():
+    return json.loads((HERE / "de_confounding.json").read_text())
+
+
+def test_site_confounding_is_real():
+    meta = pd.read_csv(HERE / "tables" / "sample_metadata.csv")
+    meta["tss"] = meta["sample_id"].str.split("-").str[1]
+    tumour = meta[meta["sample_type"] == "Primary Tumor"]
+    normal = meta[meta["sample_type"] == "Solid Tissue Normal"]
+    assert normal["tss"].nunique() < tumour["tss"].nunique(), (
+        "the normals come from fewer source sites than the tumours")
+    top = normal["tss"].value_counts().idxmax()
+    share_normal = (normal["tss"] == top).mean()
+    share_tumour = (tumour["tss"] == top).mean()
+    assert share_normal > 3 * share_tumour, (
+        f"site {top} is {share_normal:.0%} of the normals against "
+        f"{share_tumour:.0%} of the tumours, so sample type and site are not "
+        "separable in a ~sample_type model")
+
+
+def test_model_comparison_matches_the_recorded_run(confounding):
+    table = pd.read_csv(HERE / "tables" / "de_model_comparison.csv")
+    assert list(table["model"]) == [m["model"] for m in confounding["models"]]
+    for row, recorded in zip(table.to_dict("records"), confounding["models"]):
+        assert row["significant"] == recorded["significant"], row["model"]
+        assert row["kept_from_baseline"] == recorded["kept_from_baseline"], row["model"]
+
+
+def test_robust_set_is_smaller_than_the_headline(confounding, summary):
+    robust = pd.read_csv(HERE / "tables" / "de_robust_genes.csv")
+    assert len(robust) == confounding["robust_genes"]
+    assert len(robust) < summary["de_significant"], (
+        "the set that survives every design is a subset of the headline count")
+    baseline = pd.read_csv(HERE / "tables" / "de_results_all.csv")
+    sig = baseline[(baseline["padj"] < 0.05) & (baseline["log2FoldChange"].abs() > 1)]
+    assert set(robust["gene"]) <= set(sig["gene"]), (
+        "every robust gene is also significant in the baseline model")
+
+
+def test_the_write_ups_quote_the_robust_set(confounding):
+    robust = f"{confounding['robust_genes']:,}"
+    for name in ("README.md", "REPORT.md"):
+        text = (HERE / name).read_text()
+        assert robust in text, f"{name} gives the number that survives every design"
+        assert "tissue source site" in text, f"{name} says what the confounding is"
