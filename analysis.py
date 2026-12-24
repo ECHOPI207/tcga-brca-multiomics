@@ -13,8 +13,6 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-from lifelines import CoxPHFitter, KaplanMeierFitter
-from lifelines.statistics import logrank_test, multivariate_logrank_test
 from pydeseq2.dds import DeseqDataSet
 from pydeseq2.ds import DeseqStats
 
@@ -172,6 +170,11 @@ def mutation_analysis(manifest, clinical):
 
 
 def survival_analysis(clinical):
+    # Imported here, not at module level, so the expression work and the
+    # confounding check run without the survival stack installed.
+    from lifelines import CoxPHFitter, KaplanMeierFitter
+    from lifelines.statistics import logrank_test, multivariate_logrank_test
+
     surv = clinical[(clinical["os_days"].notna()) & (clinical["os_days"] > 0)].copy()
     kmf = KaplanMeierFitter()
     fig, ax = plt.subplots(figsize=(7.4, 4.4))
@@ -284,6 +287,93 @@ def cohort_summary(clinical, meta):
     return df
 
 
+# --- is the tumour-vs-normal contrast confounded with tissue source site? ---
+# The cohort's normals come from a handful of TCGA tissue source sites and its
+# tumours from many, and some normals come from cases that also contributed a
+# tumour. A ~sample_type model cannot tell a tumour effect from a site effect,
+# so the same contrast is refitted two more ways and the three gene sets are
+# compared. This step reads only files that are in the repository, so it runs
+# from a clone: python analysis.py --confounding-check
+BASE_DESIGN = "~sample_type"
+SITE_DESIGN = "~tss + sample_type"
+PAIR_DESIGN = "~case_id + sample_type"
+
+
+def _fit(counts, metadata, design, sample_ids):
+    sub = counts[sample_ids]
+    dds = DeseqDataSet(counts=sub.T, metadata=metadata.loc[sample_ids],
+                       design=design, quiet=True)
+    dds.deseq2()
+    stats = DeseqStats(dds, contrast=["sample_type", "Primary Tumor",
+                                      "Solid Tissue Normal"], quiet=True)
+    stats.summary()
+    res = (stats.results_df.reset_index().rename(columns={"index": "gene"})
+           .dropna(subset=["padj"]))
+    sig = res[(res["padj"] < 0.05) & (res["log2FoldChange"].abs() > 1)]
+    return res, set(sig["gene"])
+
+
+def confounding_check():
+    counts = pd.read_csv(HERE / "data" / "counts_matrix.csv.gz", index_col=0)
+    meta = pd.read_csv(TABLES / "sample_metadata.csv")
+    meta["tss"] = meta["sample_id"].str.split("-").str[1]
+    keep = (counts >= 10).sum(axis=1) >= max(5, int(0.1 * counts.shape[1]))
+    counts = counts[keep]
+    meta = meta.set_index("sample_id").loc[counts.columns]
+
+    site = (meta.groupby(["tss", "sample_type"]).size().unstack(fill_value=0)
+            .rename_axis(None, axis=1).reset_index()
+            .sort_values("Solid Tissue Normal", ascending=False))
+    site.to_csv(TABLES / "site_distribution.csv", index=False)
+
+    both = meta.groupby("tss")["sample_type"].nunique()
+    both = list(both[both == 2].index)
+    site_ids = list(meta.index[meta["tss"].isin(both)])
+
+    tumour = meta[meta["sample_type"] == "Primary Tumor"]
+    normal = meta[meta["sample_type"] == "Solid Tissue Normal"]
+    pairs = sorted(set(tumour["case_id"]) & set(normal["case_id"]))
+    pair_ids = [meta.index[(meta["case_id"] == c) & (meta["sample_type"] == t)][0]
+                for c in pairs for t in ("Primary Tumor", "Solid Tissue Normal")]
+
+    _, base = _fit(counts, meta, BASE_DESIGN, list(meta.index))
+    _, by_site = _fit(counts, meta, SITE_DESIGN, site_ids)
+    _, by_pair = _fit(counts, meta, PAIR_DESIGN, pair_ids)
+
+    rows = [
+        {"model": "baseline", "design": BASE_DESIGN, "samples": len(meta),
+         "significant": len(base), "kept_from_baseline": len(base),
+         "new_vs_baseline": 0},
+        {"model": "site-adjusted", "design": SITE_DESIGN, "samples": len(site_ids),
+         "significant": len(by_site), "kept_from_baseline": len(base & by_site),
+         "new_vs_baseline": len(by_site - base)},
+        {"model": "matched pairs", "design": PAIR_DESIGN, "samples": len(pair_ids),
+         "significant": len(by_pair), "kept_from_baseline": len(base & by_pair),
+         "new_vs_baseline": len(by_pair - base)},
+    ]
+    comparison = pd.DataFrame(rows)
+    comparison.to_csv(TABLES / "de_model_comparison.csv", index=False)
+    robust = sorted(base & by_site & by_pair)
+    pd.DataFrame({"gene": robust}).to_csv(TABLES / "de_robust_genes.csv", index=False)
+
+    top_site = site.iloc[0]
+    result = {
+        "pairs": len(pairs),
+        "sites_tumour": int(meta.loc[meta["sample_type"] == "Primary Tumor", "tss"].nunique()),
+        "sites_normal": int(meta.loc[meta["sample_type"] == "Solid Tissue Normal", "tss"].nunique()),
+        "largest_normal_site": str(top_site["tss"]),
+        "largest_normal_site_pct_of_normals": round(
+            100 * top_site["Solid Tissue Normal"] / len(normal), 1),
+        "largest_normal_site_pct_of_tumours": round(
+            100 * top_site["Primary Tumor"] / len(tumour), 1),
+        "models": rows,
+        "robust_genes": len(robust),
+    }
+    (HERE / "de_confounding.json").write_text(json.dumps(result, indent=1))
+    print(json.dumps(result, indent=1))
+    return result
+
+
 def main():
     clinical = pd.read_csv(RAW / "clinical_cohort.csv")
     tman = pd.read_csv(RAW / "star_manifest_selected_tumor.csv")
@@ -333,4 +423,8 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+    if "--confounding-check" in sys.argv:
+        confounding_check()
+    else:
+        main()

@@ -18,6 +18,8 @@ NAVY, TEAL, GREY = "#14304d", "#1b7f7a", "#5a6b7a"
 def main():
     s = json.loads((HERE / "summary.json").read_text())
     meta = json.loads((HERE / "data/raw/download_meta.json").read_text())
+    conf_path = HERE / "de_confounding.json"
+    conf = json.loads(conf_path.read_text()) if conf_path.exists() else None
     surv = s["survival"]
     mp = s["mutation_pct"]
     cox = pd.DataFrame(surv["cox_hr"]).set_index("term")
@@ -27,6 +29,35 @@ def main():
     top_up = ", ".join(f"{r['gene']} ({r['log2FoldChange']:+.1f})" for r in s["de_top_up"][:3])
     top_down = ", ".join(f"{r['gene']} ({r['log2FoldChange']:+.1f})" for r in s["de_top_down"][:3])
     subtypes = ", ".join(f"{k} {v}" for k, v in s["subtype_counts"].items())
+
+    if conf:
+        by_model = {m["model"]: m for m in conf["models"]}
+        site_m, pair_m = by_model["site-adjusted"], by_model["matched pairs"]
+        confounding = (
+            f"- **The tumour-vs-normal contrast is confounded with tissue source "
+            f"site.** The normals come from {conf['sites_normal']} TCGA source sites "
+            f"and the tumours from {conf['sites_tumour']}; site "
+            f"{conf['largest_normal_site']} alone supplies "
+            f"{conf['largest_normal_site_pct_of_normals']}% of the normals against "
+            f"{conf['largest_normal_site_pct_of_tumours']}% of the tumours, and "
+            f"{conf['pairs']} of the normals come from cases that also contributed a "
+            f"tumour. A `~sample_type` model cannot separate a tumour effect from a "
+            f"site effect, so the same contrast was refitted two more ways "
+            f"(`analysis.py --confounding-check`, which runs from a clone). "
+            f"Adjusting for site within the sites that have both "
+            f"(`{site_m['design']}`, {site_m['samples']} samples) gives "
+            f"{site_m['significant']:,} genes, {site_m['kept_from_baseline']:,} of the "
+            f"baseline's; the {conf['pairs']} matched pairs "
+            f"(`{pair_m['design']}`) give {pair_m['significant']:,}, "
+            f"{pair_m['kept_from_baseline']:,} of the baseline's. "
+            f"**{conf['robust_genes']:,} genes are significant under all three "
+            f"designs**, and that is the set to quote: the headline "
+            f"{s['de_significant']:,} is the upper bound a confounded design "
+            f"produces. Per-model counts in `tables/de_model_comparison.csv`, "
+            f"the shared set in `tables/de_robust_genes.csv`, the site breakdown "
+            f"in `tables/site_distribution.csv`.\n")
+    else:
+        confounding = ""
 
     report = f"""# TCGA-BRCA Multi-Omics Analysis — report
 
@@ -51,8 +82,10 @@ Expression: {s['tumor_samples']} tumor + {s['normal_samples']} normal STAR files
 ## Findings
 - **Differential expression (DESeq2, tumor vs normal):** {s['de_significant']:,}
   genes at padj < 0.05 and |log2FC| > 1 ({s['de_up']:,} up, {s['de_down']:,} down).
-  Strongest up: {top_up}. Strongest down: {top_down} — the classic breast
-  tumor program (proliferation up, adipose/differentiation genes down).
+  Strongest up: {top_up}. Strongest down: {top_down}. No pathway or
+  signature analysis was run here, so the direction of individual genes is
+  reported without a programme-level reading of it.
+{confounding}
 - **Mutation landscape:** TP53 mutated in {mp['TP53']}% of tumors, PIK3CA
   {mp['PIK3CA']}%, GATA3 {mp['GATA3']}%, CDH1 {mp['CDH1']}%; median
   {s['median_mutations_per_tumor']:.0f} non-synonymous mutations per tumor.
@@ -136,18 +169,30 @@ subtypes; Cox PH with age (per year), stage (ordinal I–IV), subtype
 """
     (HERE / "DATA_DICTIONARY.md").write_text(dictionary)
 
+    robust_line = (
+        f"- **{conf['robust_genes']:,} of them survive all three designs.** The "
+        f"baseline `~sample_type` model is confounded with tissue source site: "
+        f"the normals come from {conf['sites_normal']} sites and the tumours from "
+        f"{conf['sites_tumour']}, site {conf['largest_normal_site']} supplies "
+        f"{conf['largest_normal_site_pct_of_normals']}% of the normals against "
+        f"{conf['largest_normal_site_pct_of_tumours']}% of the tumours, and "
+        f"{conf['pairs']} normals come from cases that also gave a tumour. "
+        f"Refitting with site, and on the matched pairs, leaves "
+        f"{conf['robust_genes']:,} genes significant every way. Quote that number, "
+        f"not the headline.\n" if conf else "")
     readme = f"""# TCGA-BRCA Multi-Omics Analysis
 
-End-to-end analysis of open-access TCGA breast cancer data: subtype-stratified
-cohort, DESeq2 tumor-vs-normal expression, somatic mutation landscape, and
-survival modeling (Kaplan–Meier + Cox PH).
+[![CI](https://github.com/ECHOPI207/tcga-brca-multiomics/actions/workflows/ci.yml/badge.svg)](https://github.com/ECHOPI207/tcga-brca-multiomics/actions/workflows/ci.yml)
 
-## Headline results (sampled cohort)
-- {s['cohort_cases']} tumor cases ({subtypes}) + {s['normal_samples']} normals,
-  sampled from {meta['gdc_cases_total']:,} GDC cases (PAM50-stratified, documented)
-- DESeq2: {s['de_significant']:,} significant genes (padj<0.05, |log2FC|>1)
-- Mutations: TP53 {mp['TP53']}%, PIK3CA {mp['PIK3CA']}%, GATA3 {mp['GATA3']}%, CDH1 {mp['CDH1']}%
-- Survival: underpowered in-sample (26 deaths; PAM50 log-rank p={surv['logrank_pam50_p']:.2g}, reported honestly); Cox stage HR {hr('stage_num')}
+{s['tumor_samples']} tumours vs {s['normal_samples']} normals: {s['de_significant']:,} differentially expressed genes, of which {format(conf['robust_genes'], ',') if conf else 'an unknown number'} hold up once tissue source site is accounted for — and a survival result reported as underpowered, because it is.
+
+## What it does
+Differential expression, mutation frequency and survival analysis on a PAM50-stratified TCGA-BRCA cohort from the GDC.
+
+## Key results (executed)
+- {s['tumor_samples']} tumours + {s['normal_samples']} normals; **{s['de_significant']:,} DE genes** at padj<0.05, |log2FC|>1.
+{robust_line}- TP53 mutated in {mp['TP53']}%, PIK3CA in {mp['PIK3CA']}% of tumours.
+- Survival: null result, honestly labelled underpowered ({surv['deaths']} deaths, log-rank p={surv['logrank_pam50_p']:.2g}) — no prognostic claim made.
 
 ## Contents
 | File | Purpose |

@@ -1,0 +1,35 @@
+{
+ "pairs": 15,
+ "sites_tumour": 25,
+ "sites_normal": 6,
+ "largest_normal_site": "BH",
+ "largest_normal_site_pct_of_normals": 64.0,
+ "largest_normal_site_pct_of_tumours": 13.8,
+ "models": [
+  {
+   "model": "baseline",
+   "design": "~sample_type",
+   "samples": 245,
+   "significant": 6848,
+   "kept_from_baseline": 6848,
+   "new_vs_baseline": 0
+  },
+  {
+   "model": "site-adjusted",
+   "design": "~tss + sample_type",
+   "samples": 113,
+   "significant": 6366,
+   "kept_from_baseline": 5582,
+   "new_vs_baseline": 784
+  },
+  {
+   "model": "matched pairs",
+   "design": "~case_id + sample_type",
+   "samples": 30,
+   "significant": 6530,
+   "kept_from_baseline": 4534,
+   "new_vs_baseline": 1996
+  }
+ ],
+ "robust_genes": 4200
+}

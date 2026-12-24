@@ -21,8 +21,11 @@ Expression: 195 tumor + 50 normal STAR files,
 ## Findings
 - **Differential expression (DESeq2, tumor vs normal):** 6,848
   genes at padj < 0.05 and |log2FC| > 1 (4,218 up, 2,630 down).
-  Strongest up: CST1 (+7.9), CASP14 (+7.7), DSCAM-AS1 (+7.6). Strongest down: LEP (-6.4), FP325317.1 (-6.3), LINCADL (-6.0) — the classic breast
-  tumor program (proliferation up, adipose/differentiation genes down).
+  Strongest up: CST1 (+7.9), CASP14 (+7.7), DSCAM-AS1 (+7.6). Strongest down: LEP (-6.4), FP325317.1 (-6.3), LINCADL (-6.0). No pathway or
+  signature analysis was run here, so the direction of individual genes is
+  reported without a programme-level reading of it.
+- **The tumour-vs-normal contrast is confounded with tissue source site.** The normals come from 6 TCGA source sites and the tumours from 25; site BH alone supplies 64.0% of the normals against 13.8% of the tumours, and 15 of the normals come from cases that also contributed a tumour. A `~sample_type` model cannot separate a tumour effect from a site effect, so the same contrast was refitted two more ways (`analysis.py --confounding-check`, which runs from a clone). Adjusting for site within the sites that have both (`~tss + sample_type`, 113 samples) gives 6,366 genes, 5,582 of the baseline's; the 15 matched pairs (`~case_id + sample_type`) give 6,530, 4,534 of the baseline's. **4,200 genes are significant under all three designs**, and that is the set to quote: the headline 6,848 is the upper bound a confounded design produces. Per-model counts in `tables/de_model_comparison.csv`, the shared set in `tables/de_robust_genes.csv`, the site breakdown in `tables/site_distribution.csv`.
+
 - **Mutation landscape:** TP53 mutated in 53.0% of tumors, PIK3CA
   28.4%, GATA3 6.6%, CDH1 8.7%; median
   39 non-synonymous mutations per tumor.
